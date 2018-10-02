@@ -76,7 +76,7 @@ The following files need to be modified (from master branch):
 <add name="WhatfitsDb" providerName="System.Data.SqlClient"
 connectionString="Data
 Source=tcp:webapp491a.database.windows.net,1433;Initial
-Catalog=WhatfitsDb;Persist Security Info=False;UserID=rsanchez;Password=ajfLV5nMkLAZ6Dpj;MultipleActiveResultSets=False;Encryp
+Catalog=WhatfitsDb;Persist Security Info=False;UserID=(See Key);Password=(See Key);MultipleActiveResultSets=False;Encryp
 t=True;TrustServerCertificate=False;Connection Timeout=30;"/>
 </connectionStrings>`
 		 - After
