@@ -14,7 +14,6 @@ The following files need to be modified (from master branch):
 	 -  Web.config (Whatfits/server/server/)
 
 ## The Modifications
-
  - **Chat.vue**
 	 - Line 59:
 		 - Before:
@@ -41,20 +40,20 @@ The following files need to be modified (from master branch):
 	 -  **Request.js**
 		 - Line 3:
 			 - BEFORE:
-				 - 'Access-Control-Allow-Origin'​ : ​ 'http://localhost:8080'​ ,
+				 - `'Access-Control-Allow-Origin'​ : ​ 'http://localhost:8080'​ ,`
 			 - AFTER:
-				 - 'Access-Control-Allow-Origin'​ : ​ 'https://www.whatfits.social'​ ,
+				 - `'Access-Control-Allow-Origin'​ : ​ 'https://www.whatfits.social'​ ,`
 		 - Line 9:
 			 - BEFORE:
-				 - url: ​ 'http://localhost/server/'
+				 - `url: ​ 'http://localhost/server/'`
 			 - AFTER:
-				 - url: ​ 'https://www.whatfits.social/server/'
+				 - `url: ​ 'https://www.whatfits.social/server/'`
 	 -  **User.js**
 		 - Line 8:
 			 - BEFORE:
-				 - profilepicture: ​ 'http://localhost/images/profileImages/'​ ,
+				 - `profilepicture: ​ 'http://localhost/images/profileImages/'​ ,`
 			 - AFTER:
-				 - profilepicture: ​ 'https://www.whatfits.social/images/profileImages/'​ ,
+				 - `profilepicture: ​ 'https://www.whatfits.social/images/profileImages/'​ ,`
  - **In ROUTER folder **
 	 - **Index.js**
 		 - Line 12:
@@ -73,31 +72,20 @@ The following files need to be modified (from master branch):
  - **In Server**
 	 - **Web.Config**
 		 - Before
-			 - `<!-- SQL Connection String for local development. -Rob -->
-<​ connectionStrings​ >
-<​ add​ ​ name​ = ​ "WhatfitsDb"​ ​ providerName​ = ​ "System.Data.SqlClient"
-connectionString​ = ​ "data source=.\SQLEXPRESS; initial catalog=WhatfitsDb;
-integrated security=SSPI"​ />
-</​ connectionStrings​ >
-<!-- SQL Connection String for Azure Database. -Rob -->
-<!--
-<connectionStrings>
+> `<connectionStrings>
 <add name="WhatfitsDb" providerName="System.Data.SqlClient"
 connectionString="Data
 Source=tcp:webapp491a.database.windows.net,1433;Initial
 Catalog=WhatfitsDb;Persist Security Info=False;UserID=rsanchez;Password=ajfLV5nMkLAZ6Dpj;MultipleActiveResultSets=False;Encryp
 t=True;TrustServerCertificate=False;Connection Timeout=30;"/>
-</connectionStrings>
--->
-</​ configuration​ >`
+</connectionStrings>`
 		 - After
-			 - `<!-- SQL Connection String for Azure Database. -Rob -->
-<​ connectionStrings​ >
-<​ add​ ​ name​ = ​ "WhatfitsDb"​ ​ providerName​ = ​ "System.Data.SqlClient"
-connectionString​ = ​ "Data
-Source=tcp:webapp491a.database.windows.net,1433;Initial
-Catalog=WhatfitsDb;Persist Security Info=False;User
-ID=(See Key);Password=(See Key);MultipleActiveResultSets=False;Encryp
-t=True;TrustServerCertificate=False;Connection Timeout=30;"​ />
-</​ connectionStrings​ >
-</​ configuration​ >`
+<!-- SQL Connection String for Azure Database. -Rob -->
+    <​ connectionStrings​ >
+    		<​ add​ ​ name​ = ​ "WhatfitsDb"​ ​ providerName​ = ​ "System.Data.SqlClient"
+    		connectionString​ = ​ "Data
+    		Source=tcp:webapp491a.database.windows.net,1433;Initial
+    		Catalog=WhatfitsDb;Persist Security Info=False;User
+    		ID=(See Key);Password=(See Key);MultipleActiveResultSets=False;Encryp
+    		t=True;TrustServerCertificate=False;Connection Timeout=30;"​ />
+    </​ connectionStrings​ >
