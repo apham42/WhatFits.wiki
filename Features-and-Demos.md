@@ -2,6 +2,8 @@
 
 The following is a guide through all the usable features from a user's point of view. 
 
+[TOC]
+
 ## Registration
 
 For  our application we needed the following 
@@ -93,6 +95,10 @@ Communicate between two registered users. They both need to follow each other to
 ## User Reviews
 Reviews other Users based on meeting up with them
 ## Search
-### Search by user name
-### Search by Location
+
+This allows you to be social with other registered users. You input an address that you want to find users. Once found they appear on the search results with how far they are in miles. You can filter based on address, skill, and distance.
+
+![](https://i.imgur.com/qyjNpop.png)
+
+
 
