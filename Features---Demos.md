@@ -1,0 +1,100 @@
+# A brief description of each feature and Demo
+
+The following is a guide through all the usable features from a user's point of view. 
+
+[TOC]
+
+## Registration
+
+For  our application we needed the following 
+
+* Username
+  * Authentication Reasons
+* Password
+  * Authentication Reasons
+* Full Name
+  * User Profile
+* Address (Address, City, State, and  Zip code)
+  * Searching
+* Skill Level
+  * User Profile and Searching
+* 3 Security Questions
+  * Password Recovery
+
+***Username*** is supposed to be unique. That is that no other user has the same username.
+
+***Password*** utilizes [Troy Hunt's database](https://haveibeenpwned.com/Passwords) on vulnerable passwords. Typing in a weak or generic password will display a warning message and prevent user from registering. We believe this is a better approach than generating an arbitrary password with bewildering requirements (i.e. Those passwords that want at least 2 capitalized letters ,1 number, and 1 special character.)
+
+![](https://i.imgur.com/oTfOzRJ.png)
+
+> Password as "password"
+
+
+
+***Full name***  is  used to display on your profile. You can modify this name in the "edit profile" section.
+
+***Address*** is used to find people around you. Currently there is no way to edit your address. That was outside our current scope for the project. We use [Google Map's GeoCode API](https://developers.google.com/maps/documentation/geocoding/start)  to verify your address is within Los Angeles or Orange Counties.
+
+***Skill Level*** is used to filter out people who are not on your skill level. This is modifiable in the "edit profile".
+
+***Security Questions*** is to used for password recovery.
+
+![](https://i.imgur.com/P2gJkO2.png)
+
+------
+## Login
+
+Logging in only requires the user to input their username and password to be authenticated in to their account.
+
+![](https://i.imgur.com/txQJMni.png)
+
+## Profile
+
+The center piece of this web application. There are five different features a user can use on thier profile. 
+
+* Edit Profile
+* Add a Workout Log
+* Show following list (Bottom right)
+* Search other users
+
+![](https://i.imgur.com/OvoHzOa.png)
+
+> New user profile, You can change the profile image and description.
+
+## Password Reset
+
+In case the user forgets thier password we have included a recovery method to regain access to their account. The user needs to do the following:
+
+* Input their username
+* Input their security answers
+
+![](https://i.imgur.com/RUtaseN.png)
+
+> You need a username  to change your password. It beings your questions from the database.
+
+![](https://i.imgur.com/hEuwgFr.png)
+
+> Answer the three questions correctly will allow you to input a new password.
+
+
+## Edit Profile
+
+This enables the user to customize their user profile. 
+
+![](https://i.imgur.com/CidlkFT.png)
+
+> One thing that needed to be remove is Email. We where planning on showing your email publicly but found it to be a privacy hazard
+
+
+
+## Workout Logging
+Logs workouts based on whether its cardio or weightlifting and displays them on the user's profile
+
+## Chat
+Communicate between two registered users. They both need to follow each other to communicate.
+## User Reviews
+Reviews other Users based on meeting up with them
+## Search
+### Search by user name
+### Search by Location
+
