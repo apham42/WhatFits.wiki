@@ -6,6 +6,10 @@ This project was part of our senior design class at the California State Univers
 
 Whatfits was a collaborative effort between [Aaron Pham](https://github.com/apham42), [Abram Villanueva](https://github.com/apvillan), [George Cheng](https://github.com/George17688), [Longcheng Chi](https://github.com/DPmax), and [Roberto Sanchez](https://github.com/Zyxel-1).
 
+## What is "Whatfits"?
+Our goal for Whatfits is to unite people to workout with each other and track their progress. People can register as either a "Beginner", "Intermidate", or "Advance" based on their preference. Using the search feature you can find people in your area (Current scope is Los Angeles and Orange Counties) who share similar skill level. We have followers list to keep track of people you enjoyed working out with and included is a rating/review for each people you worked out.
+
+![Gif of Homepage](https://i.imgur.com/31BOuv0.gif)
 ## Features
 The web app comes with the following features:
 - **Registration**
