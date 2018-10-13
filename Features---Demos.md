@@ -2,8 +2,6 @@
 
 The following is a guide through all the usable features from a user's point of view. 
 
-[TOC]
-
 ## Registration
 
 For  our application we needed the following 
