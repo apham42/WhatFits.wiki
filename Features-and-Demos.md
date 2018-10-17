@@ -41,6 +41,14 @@ For  our application we needed the following
 
 ![](https://i.imgur.com/P2gJkO2.png)
 
+> Sample inputs used.
+
+Once that has been completed you have successfully registered to our system.
+
+![](https://i.imgur.com/daWidTj.gif)
+
+> Successful modal used to show that registration was successful
+
 ------
 ## Login
 
@@ -87,18 +95,77 @@ This enables the user to customize their user profile.
 
 
 
-## Workout Logging
+## Workout Logs
 Logs workouts based on whether its cardio or weightlifting and displays them on the user's profile
+
+![](https://i.imgur.com/5FskO1y.png)
+
+> Inputting a new cardio workout log
+
+
+
+
+
+![](https://i.imgur.com/8R85y3j.png)
+
+> Inputting a new weightlifting  log. Note: We should of added how much they where lifting. A small detail that went missing. 
+
+
 
 ## Chat
 Communicate between two registered users. They both need to follow each other to communicate.
+
+![](https://i.imgur.com/PLnpbCt.png)
+
+> In order to chat you must be following them to be added to your "Follows List".  This should of just been called "Friends List"
+
+A **bad design** on our part is that both parties must be following each other in order to fully utilize the chat feature. ¯\_(ツ)_/¯
+
 ## User Reviews
 Reviews other Users based on meeting up with them
+
+![](https://i.imgur.com/17vTcIg.png)
+
+> You can rate others once you've met them. 
+
+Our original intention was to enable reviews with people after you have worked out with them. What we have right now is that anyone can review anyone. 
+
+
+
 ## Search
 
 This allows you to be social with other registered users. You input an address that you want to find users. Once found they appear on the search results with how far they are in miles. You can filter based on address, skill, and distance.
 
-![](https://i.imgur.com/qyjNpop.png)
+![](https://i.imgur.com/wfrnfEP.png)
+
+> This search was based on the user's current address. You can search by username and skill. 
+
+We wanted to display their profile picture along side  their name but ran out of time.
+
+## UserManagement
+
+This feature is specifically used for administrators on the system. Once logged in you should see a User Management button on the Nav bar which takes you to the user management page. This gives you tools to Create general or admin accounts, disable/ enable users, and delete users.
+
+### Creating Users
 
 
 
+![](https://i.imgur.com/wIl9Ucm.png)
+
+> Creating a new user. Uses the same components for registration but has a drop down with the types of users you would like to create.
+
+### Enabling and Disabling Users
+
+A simple way to "Ban" people from using their accounts.
+
+![](https://i.imgur.com/mHiU7g6.png)
+
+> Giving the ban hammer to our admins
+
+### Deleting Users
+
+Primary use of this is to get rid of accounts that are not in use. Used for testing.
+
+![](https://i.imgur.com/rWzoi3H.png)
+
+> It deletes your users. One at a time.
