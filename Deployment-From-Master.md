@@ -1,4 +1,5 @@
 # Deploying Master Branch
+The following is from the PDF of ![Deployment Notes.pdf](https://github.com/apham42/WhatFits/blob/master/Deployment_Notes.pdf)
 With some modification to the code first
 ## List of Modifications
 The following files need to be modified (from master branch):
