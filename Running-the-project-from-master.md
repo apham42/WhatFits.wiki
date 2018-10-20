@@ -1,12 +1,3 @@
-
-
-
-
-
-
-
-# Running the project from master
-
 This is a guide to help you run the application locally from master. The set up process is divided into two parts, both front-end and back-end components need to be setup in order to run the web application locally.
 
 Q. What are the main differences between Master and Production branches?
