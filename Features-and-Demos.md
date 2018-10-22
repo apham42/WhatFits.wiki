@@ -93,7 +93,8 @@ This enables the user to customize their user profile.
 
 > One thing that needed to be remove is Email. We where planning on showing your email publicly but found it to be a privacy hazard
 
-
+Here is a sample profile used.
+![](https://i.imgur.com/SIDmAQ3.png)
 
 ## Workout Logs
 Logs workouts based on whether its cardio or weightlifting and displays them on the user's profile
