@@ -115,7 +115,7 @@ Logs workouts based on whether its cardio or weightlifting and displays them on 
 ## Chat
 Communicate between two registered users. They both need to follow each other to communicate.
 
-![](https://i.imgur.com/PLnpbCt.png)
+![](https://i.imgur.com/LC2RaXB.png)
 
 > In order to chat you must be following them to be added to your "Follows List".  This should of just been called "Friends List"
 
